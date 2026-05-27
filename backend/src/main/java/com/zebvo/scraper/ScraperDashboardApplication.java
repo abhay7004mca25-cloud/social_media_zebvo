@@ -6,7 +6,7 @@ import org.springframework.cache.annotation.EnableCaching;
 
 @EnableCaching
 @SpringBootApplication
-public class ScraperDashboardApplication {
+public class ScraperDashboardApplication { // main application
     public static void main(String[] args) {
         SpringApplication.run(ScraperDashboardApplication.class, args);
     }
